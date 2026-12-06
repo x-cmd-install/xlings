@@ -14,13 +14,13 @@ x install xlings
 
 ## Code insight
 
-Total: **205,566** lines of code across **901** files in the top 5 languages.
+Total: **206,495** lines of code across **904** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 171,180 | 22,532 | 15,308 | 593 |
+| Cpp | 172,062 | 22,697 | 15,369 | 596 |
 | Sh | 22,920 | 7,391 | 3,563 | 226 |
-| Python | 2,665 | 209 | 406 | 28 |
+| Python | 2,694 | 211 | 408 | 28 |
 | Json | 2,660 | 0 | 6 | 33 |
 | PowerShell | 2,341 | 599 | 356 | 21 |
 
@@ -32,59 +32,41 @@ Total: **205,566** lines of code across **901** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v2026.12.5.2` (2026-12-05)
+- **Latest**: `v2026.12.5.3` (2026-12-05)
 - **Last commit**: 2026-12-05
-- **Assets in release**: 26
+- **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 619 · **Forks**: 49 · **Open issues**: 197 · **Contributors**: 12
+- **Stars**: 619 · **Forks**: 49 · **Open issues**: 199 · **Contributors**: 12
 
 ## Totals (cumulative)
 
-- **Releases**: 200 · **Merged PRs**: 500 · **Open PRs**: 0 · **Closed issues**: 191 · **Open issues**: 6 · **Commits**: 815
+- **Releases**: 201 · **Merged PRs**: 503 · **Open PRs**: 0 · **Closed issues**: 197 · **Open issues**: 2 · **Commits**: 818
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 8 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-06 | 49 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-06 | 63 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-08 | 100 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-10 | 100 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-15 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-06 | 9 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-07 | 50 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-07 | 63 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-09 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-11 | 100 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-16 | 100 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [luban-2026.12.5.2-linux-aarch64.tar.gz](https://github.com/d2learn/xlings/releases/download/v2026.12.5.2/luban-2026.12.5.2-linux-aarch64.tar.gz) | 3.8 MiB | `native/linux/arm64` |
-| [luban-2026.12.5.2-linux-aarch64.tar.gz.sha256](https://github.com/d2learn/xlings/releases/download/v2026.12.5.2/luban-2026.12.5.2-linux-aarch64.tar.gz.sha256) | 105 B | `native/linux/arm64` |
-| [luban-2026.12.5.2-linux-x86_64.tar.gz](https://github.com/d2learn/xlings/releases/download/v2026.12.5.2/luban-2026.12.5.2-linux-x86_64.tar.gz) | 4.5 MiB | `native/linux/x64` |
-| [luban-2026.12.5.2-linux-x86_64.tar.gz.sha256](https://github.com/d2learn/xlings/releases/download/v2026.12.5.2/luban-2026.12.5.2-linux-x86_64.tar.gz.sha256) | 104 B | `native/linux/x64` |
-| [luban-2026.12.5.2-macosx-arm64.tar.gz](https://github.com/d2learn/xlings/releases/download/v2026.12.5.2/luban-2026.12.5.2-macosx-arm64.tar.gz) | 2.8 MiB | `native/darwin/arm64` |
-| [luban-2026.12.5.2-macosx-arm64.tar.gz.sha256](https://github.com/d2learn/xlings/releases/download/v2026.12.5.2/luban-2026.12.5.2-macosx-arm64.tar.gz.sha256) | 104 B | `native/darwin/arm64` |
-| [luban-2026.12.5.2-windows-x86_64.zip](https://github.com/d2learn/xlings/releases/download/v2026.12.5.2/luban-2026.12.5.2-windows-x86_64.zip) | 1.6 MiB | `native/win/x64` |
-| [luban-2026.12.5.2-windows-x86_64.zip.sha256](https://github.com/d2learn/xlings/releases/download/v2026.12.5.2/luban-2026.12.5.2-windows-x86_64.zip.sha256) | 103 B | `native/win/x64` |
-| [luban-cursors-2026.12.5.2.tar.gz](https://github.com/d2learn/xlings/releases/download/v2026.12.5.2/luban-cursors-2026.12.5.2.tar.gz) | 54.1 KiB | `native/unknown` |
-| [luban-cursors-2026.12.5.2.tar.gz.sha256](https://github.com/d2learn/xlings/releases/download/v2026.12.5.2/luban-cursors-2026.12.5.2.tar.gz.sha256) | 99 B | `other` |
-| [luban-os-2026.12.5.2-linux-x86_64.tar.gz](https://github.com/d2learn/xlings/releases/download/v2026.12.5.2/luban-os-2026.12.5.2-linux-x86_64.tar.gz) | 6.6 MiB | `native/linux/x64` |
-| [luban-os-2026.12.5.2-linux-x86_64.tar.gz.sha256](https://github.com/d2learn/xlings/releases/download/v2026.12.5.2/luban-os-2026.12.5.2-linux-x86_64.tar.gz.sha256) | 107 B | `native/linux/x64` |
-| [luban-os-2026.12.5.2-macosx-arm64.tar.gz](https://github.com/d2learn/xlings/releases/download/v2026.12.5.2/luban-os-2026.12.5.2-macosx-arm64.tar.gz) | 4.1 MiB | `native/darwin/arm64` |
-| [luban-os-2026.12.5.2-macosx-arm64.tar.gz.sha256](https://github.com/d2learn/xlings/releases/download/v2026.12.5.2/luban-os-2026.12.5.2-macosx-arm64.tar.gz.sha256) | 107 B | `native/darwin/arm64` |
-| [luban-os-2026.12.5.2-windows-x86_64.zip](https://github.com/d2learn/xlings/releases/download/v2026.12.5.2/luban-os-2026.12.5.2-windows-x86_64.zip) | 2.8 MiB | `native/win/x64` |
-| [luban-os-2026.12.5.2-windows-x86_64.zip.sha256](https://github.com/d2learn/xlings/releases/download/v2026.12.5.2/luban-os-2026.12.5.2-windows-x86_64.zip.sha256) | 106 B | `native/win/x64` |
-| [xdesk-2026.12.5.2-linux-x86_64.tar.gz](https://github.com/d2learn/xlings/releases/download/v2026.12.5.2/xdesk-2026.12.5.2-linux-x86_64.tar.gz) | 12.8 MiB | `native/linux/x64` |
-| [xdesk-2026.12.5.2-linux-x86_64.tar.gz.sha256](https://github.com/d2learn/xlings/releases/download/v2026.12.5.2/xdesk-2026.12.5.2-linux-x86_64.tar.gz.sha256) | 104 B | `native/linux/x64` |
-| [xlings-2026.12.5.2-linux-aarch64.tar.gz](https://github.com/d2learn/xlings/releases/download/v2026.12.5.2/xlings-2026.12.5.2-linux-aarch64.tar.gz) | 20.1 MiB | `native/linux/arm64` |
-| [xlings-2026.12.5.2-linux-aarch64.tar.gz.sha256](https://github.com/d2learn/xlings/releases/download/v2026.12.5.2/xlings-2026.12.5.2-linux-aarch64.tar.gz.sha256) | 106 B | `native/linux/arm64` |
-| [xlings-2026.12.5.2-linux-x86_64.tar.gz](https://github.com/d2learn/xlings/releases/download/v2026.12.5.2/xlings-2026.12.5.2-linux-x86_64.tar.gz) | 23.2 MiB | `native/linux/x64` |
-| [xlings-2026.12.5.2-linux-x86_64.tar.gz.sha256](https://github.com/d2learn/xlings/releases/download/v2026.12.5.2/xlings-2026.12.5.2-linux-x86_64.tar.gz.sha256) | 105 B | `native/linux/x64` |
-| [xlings-2026.12.5.2-macosx-arm64.tar.gz](https://github.com/d2learn/xlings/releases/download/v2026.12.5.2/xlings-2026.12.5.2-macosx-arm64.tar.gz) | 12.5 MiB | `native/darwin/arm64` |
-| [xlings-2026.12.5.2-macosx-arm64.tar.gz.sha256](https://github.com/d2learn/xlings/releases/download/v2026.12.5.2/xlings-2026.12.5.2-macosx-arm64.tar.gz.sha256) | 105 B | `native/darwin/arm64` |
-| [xlings-2026.12.5.2-windows-x86_64.zip](https://github.com/d2learn/xlings/releases/download/v2026.12.5.2/xlings-2026.12.5.2-windows-x86_64.zip) | 24.1 MiB | `native/win/x64` |
-| [xlings-2026.12.5.2-windows-x86_64.zip.sha256](https://github.com/d2learn/xlings/releases/download/v2026.12.5.2/xlings-2026.12.5.2-windows-x86_64.zip.sha256) | 104 B | `native/win/x64` |
+| [xlings-2026.12.5.3-linux-aarch64.tar.gz](https://github.com/d2learn/xlings/releases/download/v2026.12.5.3/xlings-2026.12.5.3-linux-aarch64.tar.gz) | 20.2 MiB | `native/linux/arm64` |
+| [xlings-2026.12.5.3-linux-aarch64.tar.gz.sha256](https://github.com/d2learn/xlings/releases/download/v2026.12.5.3/xlings-2026.12.5.3-linux-aarch64.tar.gz.sha256) | 106 B | `native/linux/arm64` |
+| [xlings-2026.12.5.3-linux-x86_64.tar.gz](https://github.com/d2learn/xlings/releases/download/v2026.12.5.3/xlings-2026.12.5.3-linux-x86_64.tar.gz) | 23.3 MiB | `native/linux/x64` |
+| [xlings-2026.12.5.3-linux-x86_64.tar.gz.sha256](https://github.com/d2learn/xlings/releases/download/v2026.12.5.3/xlings-2026.12.5.3-linux-x86_64.tar.gz.sha256) | 105 B | `native/linux/x64` |
+| [xlings-2026.12.5.3-macosx-arm64.tar.gz](https://github.com/d2learn/xlings/releases/download/v2026.12.5.3/xlings-2026.12.5.3-macosx-arm64.tar.gz) | 12.6 MiB | `native/darwin/arm64` |
+| [xlings-2026.12.5.3-macosx-arm64.tar.gz.sha256](https://github.com/d2learn/xlings/releases/download/v2026.12.5.3/xlings-2026.12.5.3-macosx-arm64.tar.gz.sha256) | 105 B | `native/darwin/arm64` |
+| [xlings-2026.12.5.3-windows-x86_64.zip](https://github.com/d2learn/xlings/releases/download/v2026.12.5.3/xlings-2026.12.5.3-windows-x86_64.zip) | 24.2 MiB | `native/win/x64` |
+| [xlings-2026.12.5.3-windows-x86_64.zip.sha256](https://github.com/d2learn/xlings/releases/download/v2026.12.5.3/xlings-2026.12.5.3-windows-x86_64.zip.sha256) | 104 B | `native/win/x64` |
 
 ## Improve this data
 
@@ -95,4 +77,4 @@ Install metadata for xlings lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T07:27:10Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:14:34Z._
