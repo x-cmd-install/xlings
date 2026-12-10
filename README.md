@@ -38,22 +38,22 @@ Total: **206,519** lines of code across **904** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 622 · **Forks**: 51 · **Open issues**: 203 · **Contributors**: 12
+- **Stars**: 622 · **Forks**: 51 · **Open issues**: 204 · **Contributors**: 12
 
 ## Totals (cumulative)
 
-- **Releases**: 201 · **Merged PRs**: 506 · **Open PRs**: 1 · **Closed issues**: 197 · **Open issues**: 6 · **Commits**: 821
+- **Releases**: 201 · **Merged PRs**: 506 · **Open PRs**: 1 · **Closed issues**: 197 · **Open issues**: 7 · **Commits**: 821
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 9 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-10 | 45 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-10 | 63 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-12 | 100 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-14 | 100 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-19 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-10 | 9 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-11 | 44 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-11 | 63 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-13 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-15 | 100 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-20 | 100 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for xlings lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:03:17Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T14:16:13Z._
