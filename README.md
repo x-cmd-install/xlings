@@ -14,11 +14,11 @@ x install xlings
 
 ## Code insight
 
-Total: **206,519** lines of code across **904** files in the top 5 languages.
+Total: **206,647** lines of code across **904** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 172,062 | 22,697 | 15,369 | 596 |
+| Cpp | 172,187 | 22,700 | 15,375 | 596 |
 | Sh | 22,944 | 7,403 | 3,565 | 226 |
 | Python | 2,694 | 211 | 408 | 28 |
 | Json | 2,660 | 0 | 6 | 33 |
@@ -33,27 +33,27 @@ Total: **206,519** lines of code across **904** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2026.12.5.3` (2026-12-05)
-- **Last commit**: 2026-12-06
+- **Last commit**: 2026-12-10
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 622 · **Forks**: 51 · **Open issues**: 204 · **Contributors**: 12
+- **Stars**: 622 · **Forks**: 51 · **Open issues**: 204 · **Contributors**: 13
 
 ## Totals (cumulative)
 
-- **Releases**: 201 · **Merged PRs**: 506 · **Open PRs**: 1 · **Closed issues**: 197 · **Open issues**: 7 · **Commits**: 821
+- **Releases**: 201 · **Merged PRs**: 508 · **Open PRs**: 1 · **Closed issues**: 198 · **Open issues**: 6 · **Commits**: 823
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 9 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-11 | 44 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-11 | 63 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-13 | 100 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-15 | 100 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-20 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-11 | 9 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-12 | 42 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-12 | 63 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-14 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-16 | 100 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-21 | 100 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for xlings lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T14:16:13Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T14:52:30Z._
