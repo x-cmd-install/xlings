@@ -14,15 +14,15 @@ x install xlings
 
 ## 代码洞察
 
-合计: **206,647** 行代码（覆盖前 5 种语言、共 **904** 个文件）。
+合计: **137,284** 行代码（覆盖前 5 种语言、共 **678** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Cpp | 172,187 | 22,700 | 15,375 | 596 |
-| Sh | 22,944 | 7,403 | 3,565 | 226 |
-| Python | 2,694 | 211 | 408 | 28 |
-| Json | 2,660 | 0 | 6 | 33 |
-| PowerShell | 2,341 | 599 | 356 | 21 |
+| Cpp | 108,640 | 18,193 | 11,414 | 392 |
+| Sh | 22,166 | 7,141 | 3,503 | 218 |
+| Python | 3,011 | 200 | 465 | 29 |
+| PowerShell | 2,323 | 558 | 347 | 20 |
+| Lua | 639 | 57 | 55 | 19 |
 
 ## 源代码
 
@@ -32,41 +32,45 @@ x install xlings
 
 ## 发布
 
-- **最新版本**: `v2026.12.5.3` (2026-12-05)
-- **最近提交**: 2026-12-10
-- **Release 含资产**: 8 个
+- **最新版本**: `v2026.12.17.1` (2026-12-16)
+- **最近提交**: 2026-12-16
+- **Release 含资产**: 12 个
 
 ## 流行度
 
-- **Star**: 622 · **Fork**: 52 · **开放 issue**: 205 · **贡献者**: 13
+- **Star**: 622 · **Fork**: 52 · **开放 issue**: 206 · **贡献者**: 13
 
 ## 累计统计
 
-- **发布数**: 201 · **已合并 PR**: 508 · **开放 PR**: 1 · **已关闭 issue**: 198 · **开放 issue**: 7 · **提交数**: 823
+- **发布数**: 202 · **已合并 PR**: 510 · **开放 PR**: 0 · **已关闭 issue**: 198 · **开放 issue**: 8 · **提交数**: 825
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 8 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-17 | 30 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-17 | 60 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-19 | 100 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-21 | 100 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-26 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-17 | 9 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-18 | 30 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-18 | 61 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-20 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-22 | 100 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-27 | 100 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [xlings-2026.12.5.3-linux-aarch64.tar.gz](https://github.com/d2learn/xlings/releases/download/v2026.12.5.3/xlings-2026.12.5.3-linux-aarch64.tar.gz) | 20.2 MiB | `native/linux/arm64` |
-| [xlings-2026.12.5.3-linux-aarch64.tar.gz.sha256](https://github.com/d2learn/xlings/releases/download/v2026.12.5.3/xlings-2026.12.5.3-linux-aarch64.tar.gz.sha256) | 106 B | `native/linux/arm64` |
-| [xlings-2026.12.5.3-linux-x86_64.tar.gz](https://github.com/d2learn/xlings/releases/download/v2026.12.5.3/xlings-2026.12.5.3-linux-x86_64.tar.gz) | 23.3 MiB | `native/linux/x64` |
-| [xlings-2026.12.5.3-linux-x86_64.tar.gz.sha256](https://github.com/d2learn/xlings/releases/download/v2026.12.5.3/xlings-2026.12.5.3-linux-x86_64.tar.gz.sha256) | 105 B | `native/linux/x64` |
-| [xlings-2026.12.5.3-macosx-arm64.tar.gz](https://github.com/d2learn/xlings/releases/download/v2026.12.5.3/xlings-2026.12.5.3-macosx-arm64.tar.gz) | 12.6 MiB | `native/darwin/arm64` |
-| [xlings-2026.12.5.3-macosx-arm64.tar.gz.sha256](https://github.com/d2learn/xlings/releases/download/v2026.12.5.3/xlings-2026.12.5.3-macosx-arm64.tar.gz.sha256) | 105 B | `native/darwin/arm64` |
-| [xlings-2026.12.5.3-windows-x86_64.zip](https://github.com/d2learn/xlings/releases/download/v2026.12.5.3/xlings-2026.12.5.3-windows-x86_64.zip) | 24.2 MiB | `native/win/x64` |
-| [xlings-2026.12.5.3-windows-x86_64.zip.sha256](https://github.com/d2learn/xlings/releases/download/v2026.12.5.3/xlings-2026.12.5.3-windows-x86_64.zip.sha256) | 104 B | `native/win/x64` |
+| [xlings-2026.12.17.1-bundle.tar.gz](https://github.com/d2learn/xlings/releases/download/v2026.12.17.1/xlings-2026.12.17.1-bundle.tar.gz) | 26.4 MiB | `native/unknown` |
+| [xlings-2026.12.17.1-bundle.tar.gz.sha256](https://github.com/d2learn/xlings/releases/download/v2026.12.17.1/xlings-2026.12.17.1-bundle.tar.gz.sha256) | 100 B | `other` |
+| [xlings-2026.12.17.1-linux-aarch64.tar.gz](https://github.com/d2learn/xlings/releases/download/v2026.12.17.1/xlings-2026.12.17.1-linux-aarch64.tar.gz) | 19.6 MiB | `native/linux/arm64` |
+| [xlings-2026.12.17.1-linux-aarch64.tar.gz.sha256](https://github.com/d2learn/xlings/releases/download/v2026.12.17.1/xlings-2026.12.17.1-linux-aarch64.tar.gz.sha256) | 107 B | `native/linux/arm64` |
+| [xlings-2026.12.17.1-linux-x86_64.tar.gz](https://github.com/d2learn/xlings/releases/download/v2026.12.17.1/xlings-2026.12.17.1-linux-x86_64.tar.gz) | 21.1 MiB | `native/linux/x64` |
+| [xlings-2026.12.17.1-linux-x86_64.tar.gz.sha256](https://github.com/d2learn/xlings/releases/download/v2026.12.17.1/xlings-2026.12.17.1-linux-x86_64.tar.gz.sha256) | 106 B | `native/linux/x64` |
+| [xlings-2026.12.17.1-macosx-arm64.tar.gz](https://github.com/d2learn/xlings/releases/download/v2026.12.17.1/xlings-2026.12.17.1-macosx-arm64.tar.gz) | 18.5 MiB | `native/darwin/arm64` |
+| [xlings-2026.12.17.1-macosx-arm64.tar.gz.sha256](https://github.com/d2learn/xlings/releases/download/v2026.12.17.1/xlings-2026.12.17.1-macosx-arm64.tar.gz.sha256) | 106 B | `native/darwin/arm64` |
+| [xlings-2026.12.17.1-windows-x86_64.zip](https://github.com/d2learn/xlings/releases/download/v2026.12.17.1/xlings-2026.12.17.1-windows-x86_64.zip) | 43.2 MiB | `native/win/x64` |
+| [xlings-2026.12.17.1-windows-x86_64.zip.sha256](https://github.com/d2learn/xlings/releases/download/v2026.12.17.1/xlings-2026.12.17.1-windows-x86_64.zip.sha256) | 105 B | `native/win/x64` |
+| [xlings-2026.12.17.1.okb](https://github.com/d2learn/xlings/releases/download/v2026.12.17.1/xlings-2026.12.17.1.okb) | 43.8 MiB | `other` |
+| [xlings-2026.12.17.1.okb.sha256](https://github.com/d2learn/xlings/releases/download/v2026.12.17.1/xlings-2026.12.17.1.okb.sha256) | 90 B | `other` |
 
 ## 改进这些数据
 
@@ -77,4 +81,4 @@ xlings 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261216.yml` · 2026-12-16T12:25:46Z._
+_数据快照: `data/card/261217.yml` · 2026-12-17T07:59:02Z._
