@@ -14,15 +14,15 @@ x install xlings
 
 ## Code insight
 
-Total: **141,589** lines of code across **703** files in the top 5 languages.
+Total: **141,608** lines of code across **705** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 112,262 | 18,615 | 11,734 | 410 |
-| Sh | 22,668 | 7,244 | 3,555 | 223 |
-| Python | 3,018 | 203 | 467 | 29 |
-| PowerShell | 2,367 | 583 | 353 | 20 |
-| Lua | 746 | 69 | 63 | 21 |
+| Cpp | 112,373 | 18,669 | 11,745 | 410 |
+| Sh | 22,598 | 7,252 | 3,553 | 224 |
+| Python | 3,021 | 205 | 467 | 29 |
+| PowerShell | 2,308 | 572 | 350 | 20 |
+| Lua | 780 | 75 | 67 | 22 |
 
 ## Source
 
@@ -32,37 +32,37 @@ Total: **141,589** lines of code across **703** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v2026.12.20.1` (2026-12-20)
-- **Last commit**: 2026-12-20
+- **Latest**: `v2026.12.21.1` (2026-12-21)
+- **Last commit**: 2026-12-21
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 622 · **Forks**: 52 · **Open issues**: 210 · **Contributors**: 13
+- **Stars**: 622 · **Forks**: 52 · **Open issues**: 212 · **Contributors**: 13
 
 ## Totals (cumulative)
 
-- **Releases**: 205 · **Merged PRs**: 517 · **Open PRs**: 1 · **Closed issues**: 200 · **Open issues**: 10 · **Commits**: 832
+- **Releases**: 208 · **Merged PRs**: 522 · **Open PRs**: 0 · **Closed issues**: 203 · **Open issues**: 9 · **Commits**: 837
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 10 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-21 | 26 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-21 | 63 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-23 | 100 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-25 | 100 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-30 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-21 | 13 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-22 | 26 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-22 | 66 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-24 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-26 | 100 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-31 | 100 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [xlings-2026.12.20.1-openkal-bundle.tar.gz](https://github.com/d2learn/xlings/releases/download/v2026.12.20.1/xlings-2026.12.20.1-openkal-bundle.tar.gz) | 29.4 MiB | `native/unknown` |
-| [xlings-2026.12.20.1-openkal-bundle.tar.gz.sha256](https://github.com/d2learn/xlings/releases/download/v2026.12.20.1/xlings-2026.12.20.1-openkal-bundle.tar.gz.sha256) | 108 B | `other` |
-| [xlings-2026.12.20.1.okb](https://github.com/d2learn/xlings/releases/download/v2026.12.20.1/xlings-2026.12.20.1.okb) | 46.6 MiB | `other` |
-| [xlings-2026.12.20.1.okb.sha256](https://github.com/d2learn/xlings/releases/download/v2026.12.20.1/xlings-2026.12.20.1.okb.sha256) | 90 B | `other` |
+| [xlings-2026.12.21.1-openkal-bundle.tar.gz](https://github.com/d2learn/xlings/releases/download/v2026.12.21.1/xlings-2026.12.21.1-openkal-bundle.tar.gz) | 29.6 MiB | `native/unknown` |
+| [xlings-2026.12.21.1-openkal-bundle.tar.gz.sha256](https://github.com/d2learn/xlings/releases/download/v2026.12.21.1/xlings-2026.12.21.1-openkal-bundle.tar.gz.sha256) | 108 B | `other` |
+| [xlings-2026.12.21.1.okb](https://github.com/d2learn/xlings/releases/download/v2026.12.21.1/xlings-2026.12.21.1.okb) | 46.8 MiB | `other` |
+| [xlings-2026.12.21.1.okb.sha256](https://github.com/d2learn/xlings/releases/download/v2026.12.21.1/xlings-2026.12.21.1.okb.sha256) | 90 B | `other` |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for xlings lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T04:44:23Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:14:59Z._
