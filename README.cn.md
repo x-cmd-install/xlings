@@ -14,12 +14,12 @@ x install xlings
 
 ## 代码洞察
 
-合计: **141,608** 行代码（覆盖前 5 种语言、共 **705** 个文件）。
+合计: **141,668** 行代码（覆盖前 5 种语言、共 **705** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Cpp | 112,373 | 18,669 | 11,745 | 410 |
-| Sh | 22,598 | 7,252 | 3,553 | 224 |
+| Cpp | 112,422 | 18,679 | 11,747 | 410 |
+| Sh | 22,602 | 7,255 | 3,554 | 224 |
 | Python | 3,021 | 205 | 467 | 29 |
 | PowerShell | 2,308 | 572 | 350 | 20 |
 | Lua | 780 | 75 | 67 | 22 |
@@ -32,37 +32,37 @@ x install xlings
 
 ## 发布
 
-- **最新版本**: `v2026.12.21.1` (2026-12-21)
+- **最新版本**: `v2026.12.22.1` (2026-12-21)
 - **最近提交**: 2026-12-21
 - **Release 含资产**: 4 个
 
 ## 流行度
 
-- **Star**: 622 · **Fork**: 52 · **开放 issue**: 212 · **贡献者**: 13
+- **Star**: 623 · **Fork**: 52 · **开放 issue**: 212 · **贡献者**: 13
 
 ## 累计统计
 
-- **发布数**: 208 · **已合并 PR**: 522 · **开放 PR**: 0 · **已关闭 issue**: 203 · **开放 issue**: 9 · **提交数**: 837
+- **发布数**: 211 · **已合并 PR**: 524 · **开放 PR**: 0 · **已关闭 issue**: 203 · **开放 issue**: 9 · **提交数**: 839
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 13 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-22 | 26 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-22 | 66 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-24 | 100 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-26 | 100 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-31 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-22 | 14 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-23 | 25 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-23 | 69 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-25 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-27 | 100 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-01 | 100 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [xlings-2026.12.21.1-openkal-bundle.tar.gz](https://github.com/d2learn/xlings/releases/download/v2026.12.21.1/xlings-2026.12.21.1-openkal-bundle.tar.gz) | 29.6 MiB | `native/unknown` |
-| [xlings-2026.12.21.1-openkal-bundle.tar.gz.sha256](https://github.com/d2learn/xlings/releases/download/v2026.12.21.1/xlings-2026.12.21.1-openkal-bundle.tar.gz.sha256) | 108 B | `other` |
-| [xlings-2026.12.21.1.okb](https://github.com/d2learn/xlings/releases/download/v2026.12.21.1/xlings-2026.12.21.1.okb) | 46.8 MiB | `other` |
-| [xlings-2026.12.21.1.okb.sha256](https://github.com/d2learn/xlings/releases/download/v2026.12.21.1/xlings-2026.12.21.1.okb.sha256) | 90 B | `other` |
+| [xlings-2026.12.22.1-openkal-bundle.tar.gz](https://github.com/d2learn/xlings/releases/download/v2026.12.22.1/xlings-2026.12.22.1-openkal-bundle.tar.gz) | 29.5 MiB | `native/unknown` |
+| [xlings-2026.12.22.1-openkal-bundle.tar.gz.sha256](https://github.com/d2learn/xlings/releases/download/v2026.12.22.1/xlings-2026.12.22.1-openkal-bundle.tar.gz.sha256) | 108 B | `other` |
+| [xlings-2026.12.22.1.okb](https://github.com/d2learn/xlings/releases/download/v2026.12.22.1/xlings-2026.12.22.1.okb) | 46.8 MiB | `other` |
+| [xlings-2026.12.22.1.okb.sha256](https://github.com/d2learn/xlings/releases/download/v2026.12.22.1/xlings-2026.12.22.1.okb.sha256) | 90 B | `other` |
 
 ## 改进这些数据
 
@@ -73,4 +73,4 @@ xlings 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261221.yml` · 2026-12-21T05:14:59Z._
+_数据快照: `data/card/261222.yml` · 2026-12-22T06:33:12Z._
