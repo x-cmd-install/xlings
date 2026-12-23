@@ -14,13 +14,13 @@ x install xlings
 
 ## Code insight
 
-Total: **141,668** lines of code across **705** files in the top 5 languages.
+Total: **141,677** lines of code across **713** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 112,422 | 18,679 | 11,747 | 410 |
-| Sh | 22,602 | 7,255 | 3,554 | 224 |
-| Python | 3,021 | 205 | 467 | 29 |
+| Cpp | 112,169 | 18,466 | 11,717 | 416 |
+| Sh | 22,686 | 7,238 | 3,556 | 225 |
+| Python | 3,168 | 200 | 484 | 30 |
 | PowerShell | 2,308 | 572 | 350 | 20 |
 | Lua | 780 | 75 | 67 | 22 |
 
@@ -32,37 +32,37 @@ Total: **141,668** lines of code across **705** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v2026.12.22.1` (2026-12-21)
-- **Last commit**: 2026-12-21
+- **Latest**: `v2026.12.22.2` (2026-12-22)
+- **Last commit**: 2026-12-22
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 623 · **Forks**: 52 · **Open issues**: 212 · **Contributors**: 13
+- **Stars**: 623 · **Forks**: 52 · **Open issues**: 213 · **Contributors**: 13
 
 ## Totals (cumulative)
 
-- **Releases**: 211 · **Merged PRs**: 524 · **Open PRs**: 0 · **Closed issues**: 203 · **Open issues**: 9 · **Commits**: 839
+- **Releases**: 212 · **Merged PRs**: 525 · **Open PRs**: 0 · **Closed issues**: 207 · **Open issues**: 6 · **Commits**: 840
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 14 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-23 | 25 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-23 | 69 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-25 | 100 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-27 | 100 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-01 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-23 | 14 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-24 | 23 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-24 | 70 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-26 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-28 | 100 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-02 | 100 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [xlings-2026.12.22.1-openkal-bundle.tar.gz](https://github.com/d2learn/xlings/releases/download/v2026.12.22.1/xlings-2026.12.22.1-openkal-bundle.tar.gz) | 29.5 MiB | `native/unknown` |
-| [xlings-2026.12.22.1-openkal-bundle.tar.gz.sha256](https://github.com/d2learn/xlings/releases/download/v2026.12.22.1/xlings-2026.12.22.1-openkal-bundle.tar.gz.sha256) | 108 B | `other` |
-| [xlings-2026.12.22.1.okb](https://github.com/d2learn/xlings/releases/download/v2026.12.22.1/xlings-2026.12.22.1.okb) | 46.8 MiB | `other` |
-| [xlings-2026.12.22.1.okb.sha256](https://github.com/d2learn/xlings/releases/download/v2026.12.22.1/xlings-2026.12.22.1.okb.sha256) | 90 B | `other` |
+| [xlings-2026.12.22.2-openkal-bundle.tar.gz](https://github.com/d2learn/xlings/releases/download/v2026.12.22.2/xlings-2026.12.22.2-openkal-bundle.tar.gz) | 29.5 MiB | `native/unknown` |
+| [xlings-2026.12.22.2-openkal-bundle.tar.gz.sha256](https://github.com/d2learn/xlings/releases/download/v2026.12.22.2/xlings-2026.12.22.2-openkal-bundle.tar.gz.sha256) | 108 B | `other` |
+| [xlings-2026.12.22.2.okb](https://github.com/d2learn/xlings/releases/download/v2026.12.22.2/xlings-2026.12.22.2.okb) | 46.9 MiB | `other` |
+| [xlings-2026.12.22.2.okb.sha256](https://github.com/d2learn/xlings/releases/download/v2026.12.22.2/xlings-2026.12.22.2.okb.sha256) | 90 B | `other` |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for xlings lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:33:11Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T05:49:45Z._
