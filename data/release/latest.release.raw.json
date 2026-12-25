@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 33803137,
       "digest": "sha256:f359f781a83382343382c93166c95add74bbeef7a70c685ff8e0fccbab864761",
-      "download_count": 423,
+      "download_count": 2107,
       "created_at": "2026-12-23T23:15:27Z",
       "updated_at": "2026-12-23T23:15:29Z",
       "browser_download_url": "https://github.com/openxlings/xlings/releases/download/v2026.12.23.1/xlings-2026.12.23.1-openkal-bundle.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 108,
       "digest": "sha256:008810055bc4f3a563415d8d61076335c8621452b7327bd99df8cf7e09f28c8f",
-      "download_count": 423,
+      "download_count": 2081,
       "created_at": "2026-12-23T23:15:27Z",
       "updated_at": "2026-12-23T23:15:27Z",
       "browser_download_url": "https://github.com/openxlings/xlings/releases/download/v2026.12.23.1/xlings-2026.12.23.1-openkal-bundle.tar.gz.sha256"
