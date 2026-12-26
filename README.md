@@ -14,13 +14,13 @@ x install xlings
 
 ## Code insight
 
-Total: **144,579** lines of code across **728** files in the top 5 languages.
+Total: **147,511** lines of code across **736** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 114,953 | 18,687 | 12,084 | 430 |
-| Sh | 22,789 | 7,270 | 3,560 | 226 |
-| Python | 3,173 | 200 | 484 | 30 |
+| Cpp | 117,782 | 18,815 | 12,285 | 437 |
+| Sh | 22,884 | 7,297 | 3,561 | 227 |
+| Python | 3,181 | 201 | 484 | 30 |
 | PowerShell | 2,308 | 572 | 350 | 20 |
 | Lua | 780 | 75 | 67 | 22 |
 
@@ -32,37 +32,39 @@ Total: **144,579** lines of code across **728** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v2026.12.23.1` (2026-12-23)
-- **Last commit**: 2026-12-24
-- **Assets in release**: 4
+- **Latest**: `v2026.12.25.1` (2026-12-25)
+- **Last commit**: 2026-12-25
+- **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 624 · **Forks**: 53 · **Open issues**: 219 · **Contributors**: 14
+- **Stars**: 624 · **Forks**: 53 · **Open issues**: 222 · **Contributors**: 14
 
 ## Totals (cumulative)
 
-- **Releases**: 213 · **Merged PRs**: 529 · **Open PRs**: 0 · **Closed issues**: 214 · **Open issues**: 5 · **Commits**: 844
+- **Releases**: 214 · **Merged PRs**: 530 · **Open PRs**: 1 · **Closed issues**: 216 · **Open issues**: 6 · **Commits**: 845
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 15 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-26 | 21 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-26 | 69 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-28 | 100 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-30 | 100 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-04 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-26 | 16 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-27 | 22 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-27 | 69 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-29 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-31 | 100 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-05 | 100 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [xlings-2026.12.23.1-openkal-bundle.tar.gz](https://github.com/d2learn/xlings/releases/download/v2026.12.23.1/xlings-2026.12.23.1-openkal-bundle.tar.gz) | 32.2 MiB | `native/unknown` |
-| [xlings-2026.12.23.1-openkal-bundle.tar.gz.sha256](https://github.com/d2learn/xlings/releases/download/v2026.12.23.1/xlings-2026.12.23.1-openkal-bundle.tar.gz.sha256) | 108 B | `other` |
-| [xlings-2026.12.23.1.okb](https://github.com/d2learn/xlings/releases/download/v2026.12.23.1/xlings-2026.12.23.1.okb) | 51.4 MiB | `other` |
-| [xlings-2026.12.23.1.okb.sha256](https://github.com/d2learn/xlings/releases/download/v2026.12.23.1/xlings-2026.12.23.1.okb.sha256) | 90 B | `other` |
+| [xlings-2026.12.25.1-openkal-bundle.tar.gz](https://github.com/d2learn/xlings/releases/download/v2026.12.25.1/xlings-2026.12.25.1-openkal-bundle.tar.gz) | 32.4 MiB | `native/unknown` |
+| [xlings-2026.12.25.1-openkal-bundle.tar.gz.sha256](https://github.com/d2learn/xlings/releases/download/v2026.12.25.1/xlings-2026.12.25.1-openkal-bundle.tar.gz.sha256) | 108 B | `other` |
+| [xlings-2026.12.25.1.okb](https://github.com/d2learn/xlings/releases/download/v2026.12.25.1/xlings-2026.12.25.1.okb) | 51.7 MiB | `other` |
+| [xlings-2026.12.25.1.okb.sha256](https://github.com/d2learn/xlings/releases/download/v2026.12.25.1/xlings-2026.12.25.1.okb.sha256) | 90 B | `other` |
+| [xlings-2026.12.25.1.tar.gz](https://github.com/d2learn/xlings/releases/download/v2026.12.25.1/xlings-2026.12.25.1.tar.gz) | 5.9 MiB | `native/unknown` |
+| [xlings-2026.12.25.1.tar.gz.sha256](https://github.com/d2learn/xlings/releases/download/v2026.12.25.1/xlings-2026.12.25.1.tar.gz.sha256) | 93 B | `other` |
 
 ## Improve this data
 
@@ -73,4 +75,4 @@ Install metadata for xlings lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T05:42:54Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T05:39:12Z._
