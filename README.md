@@ -14,13 +14,13 @@ x install xlings
 
 ## Code insight
 
-Total: **151,964** lines of code across **742** files in the top 5 languages.
+Total: **155,014** lines of code across **753** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 122,460 | 19,146 | 12,601 | 444 |
-| Sh | 22,676 | 7,236 | 3,541 | 226 |
-| Python | 3,178 | 195 | 479 | 30 |
+| Cpp | 125,493 | 19,322 | 12,891 | 455 |
+| Sh | 22,678 | 7,240 | 3,541 | 226 |
+| Python | 3,193 | 195 | 481 | 30 |
 | PowerShell | 2,308 | 572 | 350 | 20 |
 | Lua | 780 | 75 | 67 | 22 |
 
@@ -32,39 +32,39 @@ Total: **151,964** lines of code across **742** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v2026.12.30.1` (2026-12-30)
-- **Last commit**: 2026-12-30
+- **Latest**: `v2027.1.1.2` (2026-12-31)
+- **Last commit**: 2026-12-31
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 623 · **Forks**: 53 · **Open issues**: 230 · **Contributors**: 14
+- **Stars**: 623 · **Forks**: 53 · **Open issues**: 232 · **Contributors**: 14
 
 ## Totals (cumulative)
 
-- **Releases**: 221 · **Merged PRs**: 539 · **Open PRs**: 1 · **Closed issues**: 226 · **Open issues**: 4 · **Commits**: 854
+- **Releases**: 225 · **Merged PRs**: 543 · **Open PRs**: 1 · **Closed issues**: 227 · **Open issues**: 5 · **Commits**: 858
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 23 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-11-01 | 29 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-10-02 | 71 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-07-04 | 100 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2026-01-05 | 100 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-10 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-12-02 | 27 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-11-02 | 33 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-10-03 | 75 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-05 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-06 | 100 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-11 | 100 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [xlings-2026.12.30.1-openkal-bundle.tar.gz](https://github.com/d2learn/xlings/releases/download/v2026.12.30.1/xlings-2026.12.30.1-openkal-bundle.tar.gz) | 32.9 MiB | `native/unknown` |
-| [xlings-2026.12.30.1-openkal-bundle.tar.gz.sha256](https://github.com/d2learn/xlings/releases/download/v2026.12.30.1/xlings-2026.12.30.1-openkal-bundle.tar.gz.sha256) | 108 B | `other` |
-| [xlings-2026.12.30.1.okb](https://github.com/d2learn/xlings/releases/download/v2026.12.30.1/xlings-2026.12.30.1.okb) | 44.7 MiB | `other` |
-| [xlings-2026.12.30.1.okb.sha256](https://github.com/d2learn/xlings/releases/download/v2026.12.30.1/xlings-2026.12.30.1.okb.sha256) | 90 B | `other` |
-| [xlings-2026.12.30.1.tar.gz](https://github.com/d2learn/xlings/releases/download/v2026.12.30.1/xlings-2026.12.30.1.tar.gz) | 6.1 MiB | `native/unknown` |
-| [xlings-2026.12.30.1.tar.gz.sha256](https://github.com/d2learn/xlings/releases/download/v2026.12.30.1/xlings-2026.12.30.1.tar.gz.sha256) | 93 B | `other` |
+| [xlings-2027.1.1.2-openkal-bundle.tar.gz](https://github.com/d2learn/xlings/releases/download/v2027.1.1.2/xlings-2027.1.1.2-openkal-bundle.tar.gz) | 33.7 MiB | `native/unknown` |
+| [xlings-2027.1.1.2-openkal-bundle.tar.gz.sha256](https://github.com/d2learn/xlings/releases/download/v2027.1.1.2/xlings-2027.1.1.2-openkal-bundle.tar.gz.sha256) | 106 B | `other` |
+| [xlings-2027.1.1.2.okb](https://github.com/d2learn/xlings/releases/download/v2027.1.1.2/xlings-2027.1.1.2.okb) | 46.2 MiB | `other` |
+| [xlings-2027.1.1.2.okb.sha256](https://github.com/d2learn/xlings/releases/download/v2027.1.1.2/xlings-2027.1.1.2.okb.sha256) | 88 B | `other` |
+| [xlings-2027.1.1.2.tar.gz](https://github.com/d2learn/xlings/releases/download/v2027.1.1.2/xlings-2027.1.1.2.tar.gz) | 6.2 MiB | `native/unknown` |
+| [xlings-2027.1.1.2.tar.gz.sha256](https://github.com/d2learn/xlings/releases/download/v2027.1.1.2/xlings-2027.1.1.2.tar.gz.sha256) | 91 B | `other` |
 
 ## Improve this data
 
@@ -75,4 +75,4 @@ Install metadata for xlings lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:00:11Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:30:54Z._
