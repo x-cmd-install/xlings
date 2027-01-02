@@ -2,61 +2,61 @@ about:
   description: "Universal package infrastructure with OS-like SubOS isolation - Multi-version · Rootless · Decentralized Index · Agent-ready."
   license: Apache-2.0
   homepage: https://index.xlings.org
-  head: 6d02150
+  head: dcb65a8
   archived: false
-  latestVersion: "v2027.1.1.2"
-  latestRelease: "v2027.1.1.2"
+  latestVersion: "v2027.1.2.4"
+  latestRelease: "v2027.1.2.4"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T06:30:43Z
+  collectedAt: 2027-01-02T05:51:43Z
 timeline:
   created: 2024-08-19
-  lastCommit: 2026-12-31
-  lastVersion: 2026-12-31
-  lastRelease: 2026-12-31
+  lastCommit: 2027-01-02
+  lastVersion: 2027-01-02
+  lastRelease: 2027-01-02
   lastPrerelease: 
 popularity:
-  star: 623
+  star: 624
   watcher: 3
   fork: 53
-  release: 225
+  release: 229
   contributor: 14
-  pullRequest: 591
+  pullRequest: 594
   issue: 232
 language:
-  C++: 9131985
-  Shell: 1547497
-  Python: 285545
+  C++: 9307279
+  Shell: 1550372
+  Python: 286776
   PowerShell: 141354
   Lua: 32445
   C: 16515
-totalBytes: 11155341
+totalBytes: 11334741
 recent:
   last30d:
-    since: 2026-12-02
-    release: 27
+    since: 2026-12-03
+    release: 31
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
     commit: 0
   last60d:
-    since: 2026-11-02
-    release: 33
+    since: 2026-11-03
+    release: 37
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
     commit: 0
   last90d:
-    since: 2026-10-03
-    release: 75
+    since: 2026-10-04
+    release: 79
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
     commit: 0
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 100
     mergedPR: 0
     openPR: 0
@@ -64,7 +64,7 @@ recent:
     openIssue: 0
     commit: 0
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 100
     mergedPR: 0
     openPR: 0
@@ -72,7 +72,7 @@ recent:
     openIssue: 0
     commit: 0
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 100
     mergedPR: 0
     openPR: 0
@@ -80,30 +80,30 @@ recent:
     openIssue: 0
     commit: 0
 total:
-  release: 225
-  mergedPR: 543
-  openPR: 1
-  closedIssue: 227
-  openIssue: 5
-  commit: 858
+  release: 229
+  mergedPR: 547
+  openPR: 0
+  closedIssue: 229
+  openIssue: 3
+  commit: 862
 ---
 path: /home/runner/.x-repo/github.com/d2learn/xlings
-collectedAt: 2027-01-01T06:30:48Z
+collectedAt: 2027-01-02T05:51:48Z
 loc:
   Cpp:
-    code: 125493
-    comments: 19322
-    blanks: 12891
-    files: 455
+    code: 127284
+    comments: 19549
+    blanks: 13019
+    files: 458
   Sh:
-    code: 22678
-    comments: 7240
-    blanks: 3541
+    code: 22723
+    comments: 7245
+    blanks: 3542
     files: 226
   Python:
-    code: 3193
+    code: 3210
     comments: 195
-    blanks: 481
+    blanks: 483
     files: 30
   PowerShell:
     code: 2308
@@ -127,20 +127,20 @@ loc:
     files: 4
   Markdown:
     code: 0
-    comments: 10611
-    blanks: 3125
+    comments: 10780
+    blanks: 3154
     files: 98
   Text:
     code: 0
-    comments: 1464
-    blanks: 145
+    comments: 1487
+    blanks: 146
     files: 3
 total:
-  code: 156207
-  comments: 39747
-  blanks: 20756
-  files: 872
+  code: 158089
+  comments: 40171
+  blanks: 20919
+  files: 875
 ---
 
 ---
-{"id":505797731,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOMlZuIs4eJdxj","tag_name":"v2027.1.1.2","target_commitish":"6d02150462f5aaa103fe5a048310ace262b542c4","name":"2027.1.1.2","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-31T19:50:24Z","updated_at":"2026-12-31T20:17:40Z","published_at":"2026-12-31T20:17:37Z","assets":[{"id":980027767,"node_id":"RA_kwDOMlZuIs46agl3","name":"xlings-2027.1.1.2-openkal-bundle.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":35326960,"digest":"sha256:bb4931f414d7dfd1d266f43d2d5dd93e4417e19fe023a7aa878e476b540201b8","download_count":846,"created_at":"2026-12-31T20:17:38Z","updated_at":"2026-12-31T20:17:40Z"},{"id":980027766,"node_id":"RA_kwDOMlZuIs46agl2","name":"xlings-2027.1.1.2-openkal-bundle.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":106,"digest":"sha256:026ed7ee9678e58440d6f97145f7e3661a21c6ba996d4a6b7097b95bd58ec513","download_count":844,"created_at":"2026-12-31T20:17:38Z","updated_at":"2026-12-31T20:17:38Z"},{"id":980027779,"node_id":"RA_kwDOMlZuIs46agmD","name":"xlings-2027.1.1.2.okb","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":48396556,"digest":"sha256:e11cfaa50f6fb137e01491668a35957e992bf4d8e8b96b3e347c90db0525c906","download_count":3,"created_at":"2026-12-31T20:17:38Z","updated_at":"2026-12-31T20:17:40Z"},{"id":980027771,"node_id":"RA_kwDOMlZuIs46agl7","name":"xlings-2027.1.1.2.okb.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":88,"digest":"sha256:a98fca2be78d9b948ea4f3389ae16bbc5a3261722ffc9d1a06d00db3e282f802","download_count":4,"created_at":"2026-12-31T20:17:38Z","updated_at":"2026-12-31T20:17:38Z"},{"id":980027778,"node_id":"RA_kwDOMlZuIs46agmC","name":"xlings-2027.1.1.2.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":6462327,"digest":"sha256:b284628274ee325f59d6c76ee9999d2c937d49ee86ba94b4cedb28f9a3585729","download_count":7,"created_at":"2026-12-31T20:17:38Z","updated_at":"2026-12-31T20:17:39Z"},{"id":980027772,"node_id":"RA_kwDOMlZuIs46agl8","name":"xlings-2027.1.1.2.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":91,"digest":"sha256:8b37085d73c55770076e2f520aa751dc3198155f02e947e8ae4089d864b9ffbf","download_count":4,"created_at":"2026-12-31T20:17:38Z","updated_at":"2026-12-31T20:17:38Z"}],"body":""}
+{"id":507211760,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOMlZuIs4eO2_w","tag_name":"v2027.1.2.4","target_commitish":"dcb65a80d80530321b04ce4a8e3057369e2e2184","name":"2027.1.2.4","draft":false,"immutable":false,"prerelease":false,"created_at":"2027-01-02T03:31:29Z","updated_at":"2027-01-02T03:52:57Z","published_at":"2027-01-02T03:52:57Z","assets":[{"id":987487399,"node_id":"RA_kwDOMlZuIs4629yn","name":"xlings-2027.1.2.4-openkal-bundle.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":35921479,"digest":"sha256:98e1e7721d5fb85d0f380df6a4a850ae420b4492a0444c3efca4aac488c18789","download_count":109,"created_at":"2027-01-02T03:52:41Z","updated_at":"2027-01-02T03:52:56Z"},{"id":987487398,"node_id":"RA_kwDOMlZuIs4629ym","name":"xlings-2027.1.2.4-openkal-bundle.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":106,"digest":"sha256:e3549974881d2dfbfead95da83425d10ead5f8dd1437243cce6e4186f2c64ae2","download_count":106,"created_at":"2027-01-02T03:52:41Z","updated_at":"2027-01-02T03:52:41Z"},{"id":987487401,"node_id":"RA_kwDOMlZuIs4629yp","name":"xlings-2027.1.2.4.okb","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":49175944,"digest":"sha256:a8a4ea0468d37b26b8a56239c094fdb276912a547f28c7741aec677d348efd53","download_count":4,"created_at":"2027-01-02T03:52:41Z","updated_at":"2027-01-02T03:52:43Z"},{"id":987487417,"node_id":"RA_kwDOMlZuIs4629y5","name":"xlings-2027.1.2.4.okb.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":88,"digest":"sha256:b0a92129b8b6b78705c7a1ab07cc95013d52989848f9c5a5d4fd039b5c0b89f5","download_count":5,"created_at":"2027-01-02T03:52:41Z","updated_at":"2027-01-02T03:52:41Z"},{"id":987487410,"node_id":"RA_kwDOMlZuIs4629yy","name":"xlings-2027.1.2.4.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":6517794,"digest":"sha256:ebf7a97d503393063b0ef4f78e5ea924d167e492a1ee807f13a0f2d4755ad637","download_count":6,"created_at":"2027-01-02T03:52:41Z","updated_at":"2027-01-02T03:52:51Z"},{"id":987487469,"node_id":"RA_kwDOMlZuIs4629zt","name":"xlings-2027.1.2.4.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":91,"digest":"sha256:ceab71ae6c734e4035d61578ed1e9974ac1b5d5845bbfdb7659117ba3b051f19","download_count":4,"created_at":"2027-01-02T03:52:42Z","updated_at":"2027-01-02T03:52:42Z"}],"body":null}

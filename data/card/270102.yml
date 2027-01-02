@@ -1,0 +1,145 @@
+about:
+  description: "Universal package infrastructure with OS-like SubOS isolation - Multi-version · Rootless · Decentralized Index · Agent-ready."
+  license: Apache-2.0
+  homepage: https://index.xlings.org
+  head: dcb65a8
+  archived: false
+  latestVersion: "v2027.1.2.4"
+  latestRelease: "v2027.1.2.4"
+  latestPrerelease: ""
+  collectedAt: 2027-01-02T05:51:43Z
+timeline:
+  created: 2024-08-19
+  lastCommit: 2027-01-02
+  lastVersion: 2027-01-02
+  lastRelease: 2027-01-02
+  lastPrerelease: 
+popularity:
+  star: 624
+  watcher: 3
+  fork: 53
+  release: 229
+  contributor: 14
+  pullRequest: 594
+  issue: 232
+language:
+  C++: 9307279
+  Shell: 1550372
+  Python: 286776
+  PowerShell: 141354
+  Lua: 32445
+  C: 16515
+totalBytes: 11334741
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 31
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last60d:
+    since: 2026-11-03
+    release: 37
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last90d:
+    since: 2026-10-04
+    release: 79
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last180d:
+    since: 2026-07-06
+    release: 100
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last360d:
+    since: 2026-01-07
+    release: 100
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last720d:
+    since: 2025-01-12
+    release: 100
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+total:
+  release: 229
+  mergedPR: 547
+  openPR: 0
+  closedIssue: 229
+  openIssue: 3
+  commit: 862
+---
+path: /home/runner/.x-repo/github.com/d2learn/xlings
+collectedAt: 2027-01-02T05:51:48Z
+loc:
+  Cpp:
+    code: 127284
+    comments: 19549
+    blanks: 13019
+    files: 458
+  Sh:
+    code: 22723
+    comments: 7245
+    blanks: 3542
+    files: 226
+  Python:
+    code: 3210
+    comments: 195
+    blanks: 483
+    files: 30
+  PowerShell:
+    code: 2308
+    comments: 572
+    blanks: 350
+    files: 20
+  Lua:
+    code: 780
+    comments: 75
+    blanks: 67
+    files: 22
+  Toml:
+    code: 456
+    comments: 241
+    blanks: 120
+    files: 14
+  Json:
+    code: 106
+    comments: 0
+    blanks: 9
+    files: 4
+  Markdown:
+    code: 0
+    comments: 10780
+    blanks: 3154
+    files: 98
+  Text:
+    code: 0
+    comments: 1487
+    blanks: 146
+    files: 3
+total:
+  code: 158089
+  comments: 40171
+  blanks: 20919
+  files: 875
+---
+
+---
